@@ -5,3 +5,4 @@ __pycache__/
 .DS_Store
 ._*
 tableau/.~*.twbr
+*.code-workspace
